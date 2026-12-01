@@ -1,6 +1,6 @@
 import pypandoc
 
-readme = r"""# AI/ML-Based Optical Metrology System
+readme =  AI/ML-Based Optical Metrology System
 
 **Predictive Mitigation of Atmospheric Refractive Index Drift in Precision Laser Instrumentation**
 
